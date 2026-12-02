@@ -5,3 +5,4 @@ build/
 .server_logs/
 .claude/
 .cursor/
+public/
